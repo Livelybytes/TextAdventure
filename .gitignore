@@ -9,6 +9,7 @@ __pycache__/
 # Distribution / packaging
 .Python
 build/
+bin/
 develop-eggs/
 dist/
 downloads/
@@ -214,3 +215,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+pyvenv.cfg
+lib64
