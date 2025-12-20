@@ -4,10 +4,5 @@
 def main() -> None:
     print("Hello, World!")
 
-
-def t():
-    pass
-
-
 if __name__ == "__main__":
     main()
